@@ -1,0 +1,179 @@
+# Stable textdat IDs. Each line is a separate conversation, often heard out of order.
+INTRO Tubbs. I run the bar. Hear that thumping under the floor? Those pumps used to shut off at sundown.\n \nSeven people went down to find out why. Never came back. Reverend Ward took a search party after them. Only three of the search party made it back to town.\n \nStart at the old temple. Ghouls moved in when the pipes sprang a leak. Follow the wet footprints to their water cans. That's where our crew started looking.\n \nIf you find any of them alive, tell them their tab's paid.
+
+KING1 Set took his name from a ghoul who ruled in Necropolis. I knew ours when he went by Sid. We shared a water cart until he decided the folks pulling it owed him rent.
+KING2 Set calls himself the Ghoul King. His boys took over the valves under the temple. Now every family in town has to buy brass tags from him just to draw water.\n \nYesterday a man tried to open a valve without a tag. They took his hands.\n \nFind Set's Lair on level three of the temple. Kill Set, then come back and tell me.
+KING3 Look for Set's Lair on level three. His collectors take the day's haul there. He won't trust anyone else to count it.
+KING4 Set's dead? Dusty, put those brass tags away. First round of water's on the house. Been waiting years to say that.
+KING5 Set glows through a blanket. I've treated his collectors for radiation burns. Imagine what it does to the fellow they're leaning on.
+KING6 Set used to tip me with my own money. Said it was good for morale.
+KING7 Set ordered a thousand brass washers from me. I punched every last one by hand. Then I had to buy a dozen back just to fill my water tank.
+KING8 King of what? Three flights down and the roof leaks. Long live the plumbing.
+KING9 Go for Set first. As long as he's standing, he can call in more ghouls.
+KING10 Set charges by the gallon. I charge by the secret. Mine you only pay for once.
+KING11 No tag? You pay in blood.
+
+BANNER1 That sign is how the caravans find us. Half our drivers can't read. Every one of them knows that grin.
+BANNER2 Rats carried off my Bar Sign. I followed the trail of paint chips as far as the temple stairs. Then I heard one of them giving orders. In English.\n \nThey call him Ratchet. His pack nests on level four. Bring my sign back, will you? I've got a caravan due and they know the place by that picture.
+BANNER3 My Bar Sign! See that dent? That's where my first customer missed me with a bottle. He left these Cardsharp's Shades behind when he ran. They're yours.
+BANNER4 A caravan guard tried to wrestle the sign away from the rats. I pulled a splinter out of one hand and a tooth out of the other.
+BANNER5 I painted that sign. Tubbs posed for the smiling part. Took us all afternoon.
+BANNER6 They left four good bolts on the ground. Whatever stole the sign wanted the picture, not the scrap.
+BANNER7 Couldn't find the bar last night. Dusty finally came out and asked why I was knocking on the wall next to the door.
+BANNER8 Pack animals learn symbols. That sign means food to anything that's ever fed out back.
+BANNER9 Tubbs wants his sign back. Ratchet wants it for a banner. Only one of those two ever paid me for a job.
+BANNER10 You smell like the bar. Ratchet wants the board with the smiling face. Other pack took it. Hid it in their stash.\n \nBring me that Bar Sign. Then I let you through.
+BANNER11 Where's my banner? Get that Bar Sign out of their stash and give it here!
+BANNER12 Mine! Now everybody sees who's king. Pack! Supper's here!
+
+VILE1 See the grille in Reverend Ward's Staff? There's a radio in here. Give me a second. I used to fix these.\n \nIt's logged every shipment to the Enclave. Seven pump workers, all marked TEST SUBJECT. Then a payment to Ward for a second delivery. Our search party.\n \nGo back to level fifteen. The red passage leads to Reverend Ward's Lab. Stand on the plate in front of each Lab Station to use it. Once both are on, step on the center plate.\n \nKill Ward and come back here. I'll listen in on his radio.
+VILE2 Take the red passage on level fifteen. In the lab, stand on each side plate and use the Lab Station in front of you. Step on the center plate last.
+VILE3 I heard the orders on Ward's radio. When he missed his check-in, Frank Horrigan told the Enclave crew to get P-17 ready. Only Horrigan can give the order to open it.\n \nP-17 feeds straight into our water main. They tested the chemical on the seven pump workers. All seven died. Now it's our turn.\n \nGo down from level fifteen to the command deck on sixteen. Use every Reactor Switch and lever you find to open the gates. Kill Frank Horrigan before he opens P-17.
+VILE4 Ward borrowed my pencil to make a list of volunteers. He put a little mark beside every name. I asked what it meant. He folded the paper up and gave me my pencil back.
+VILE7 I cleaned the cuts on Rotgut's wrists. Stub brought me the tag he'd cut off Rotgut. Number eight. I asked Rotgut who the first seven were. He pulled his sleeve down and walked out.
+VILE8 Reverend Ward asked me who lived alone. I thought he was making up food parcels. I gave him names.
+VILE9 Ward waved us through a steel door. I heard the bolt slide home behind us. I worked it loose with a spring from one of the beds while Bleed had his back turned.
+VILE10 Three of us got out. Slug had me under one arm and that poor kid under the other. He kept asking me to talk to the kid. Keep him awake. I couldn't get a word out.
+VILE11 The preacher bought sedatives by the case. He always insisted on a receipt. Somewhere in a bunker there's a clerk who knows exactly what happened here.
+VILE12 I saw Ward come out of the temple alone. Clean white robe. An hour later Slug came up those same steps dragging two men. All three of them covered in blood.
+VILE13 One last volunteer. The Enclave thanks you.
+
+POISON1 The well taps a spring beside the second level. The old survey shows a passage from the temple to the spring.
+POISON2 Six bottles of clean water left. Half the town's in here asking for a drink and for once nobody wants whiskey.
+POISON3 Stay away from the well. I found the same parasite in the water and in a sick brahmin. The animals at the spring keep spreading it.\n \nLook for the Pump Intake on level two of the temple. Kill every creature in there. Come back when the water runs clear.
+POISON4 Check the whole Pump Intake, even the far corners. One infected animal can foul the spring again.
+POISON5 The spring's clear. Here, take my Water Merchant's Ring. You've earned it.\n \nOne thing still bothers me. There's a second pipe that joins our water main below the spring. It's shut for now. I can't find it on any of the town plans.
+POISON6 Grandma keeps saving her clean water for me. I keep pouring mine back into her cup. At this rate we'll both die polite.
+POISON7 I stripped the pump twice. Nothing wrong with it. Whatever's in the water is coming straight out of the spring.
+POISON8 Been warning people about water for years. First time the Doc's backed me up.
+POISON9 Boiling kills a lot of things. Some of what's in that well just gets more concentrated.
+POISON10 If the well goes bad, everybody leaves. Ever try selling premium goods to a tumbleweed?
+
+BONE1 The Chamber of Bone was a field hospital. When the trucks stopped coming, the staff kept taking patients in. Nobody knows where they put them all.
+BONE2 A scav brought me a tray from that place. Little round dents in it, like teeth. I sent it back.
+BONE3 If you find a medical record in there, read it. Somebody ought to know their names.
+BONE4 Grandma worked in admissions at the old hospital. She kept a copy of every patient's name. The last few pages just say "Transferred."
+BONE5 Look for levers on the side walls. Old security doors like those usually have more than one lock.
+BONE6 Bones in the walls. Bones in the beds. One little bone wearing a wedding ring.
+BONE7 The Vipers guard the inner archive now. Someone's paying good money to keep those records buried.
+BONE8 Everybody wants the loot in the Chamber of Bone. Nobody wants to split the cost of a burial.
+
+BUTCH1 Ward told us to bring blankets for the injured. Slug says Dr. Bleed already had a bed ready for every member of the search party. With straps.
+BUTCH2 Rotgut used to make one glass of whiskey last all night. Ever since Slug brought him back, he buys the whole bottle.\n \nLast night a glass broke in his hand. Cut him just above the wrist. I got a clean rag and said, "Roll up your sleeve."\n \nHe backed up against the wall. Kept saying, "I'll do it myself. I'll do it myself."
+BUTCH3 I found a broken needle in Rotgut's arm. When I went to pull it out, he asked me how long it would take for his hands to start growing.
+BUTCH4 Rotgut asked me to take the cuffs off his shirts. I offered to loosen them. He said even a loose cuff felt like a strap.
+BUTCH5 Bleed was buckling a collar around that mutant's neck. That's when I cut Rotgut loose. He kept whispering "eight." Thought he was counting the beds till I saw the tag on his wrist.
+BUTCH6 Don't touch my sleeve. I'll do it myself. I'll... See?\n \nBleed said to count backwards from ten. Ten. Nine. Then the big one sat up. I knew him. We used to... We used to...\n \nWhere's my glass?
+BUTCH7 Bleed used to buy antiseptic from me. Last time he came in he wanted enough to scrub down a whole ward. Said he was expecting company.
+BUTCH8 Slug handed me his knife and asked me to cut the tag off Rotgut's wrist. First time I've ever seen Slug's hands shake.
+BUTCH9 Ward locked us in the old infirmary. Level two of the temple. Dr. Bleed had one of our scouts on the table. I knew him by the tattoo. Rest of him... he was a super mutant.\n \nBleed told him to hold us down. He did. Slug got me and Rotgut out. Couldn't save the others.\n \nKill Dr. Bleed and his creature. Please. Before they fill those beds again.
+
+BLIND1 The Halls of the Blind. A test range for camouflage. They paid volunteers a cap for every target they could see.
+BLIND2 A scav laid a gecko skin over my menu. Could still read every word. I paid him for it. Now I can't find the damn thing.
+BLIND3 Those geckos blend in with the floor. If you see the dust move, get out of the way.
+BLIND4 Listen for claws on the floor. That's how I know there's a gecko in the pantry.
+BLIND5 A good optic out of that place could be worth more than the rest of your kit.
+BLIND6 Close one eye. Now the other. See? Exactly as much as I saw with both of 'em open.
+BLIND7 A gecko can change the color of its hide. It still leaves tracks.
+BLIND8 If you find an Optic Amulet in there, keep it under your shirt. I've got competitors.
+
+VEIL1 Sergeant Cole signed the transport orders. He finally opened one of the trucks to see why it was rocking. That's when he tried to stop the convoy.
+VEIL2 Sergeant Cole wore Enclave armor into my bar once. Sat facing the door. Never took his helmet off.
+VEIL3 Gold Serum was issued to exposed personnel. It can stop the convulsions. At this stage that's about all I'd promise.
+VEIL4 He sent me a list of names on the back of a ration card. I recognized half the people on it.
+VEIL5 The Veil of Steel is what Sergeant Cole calls his helmet. I patched the seal on it once. Too late, I reckon.
+VEIL6 Dead man walking. Bet the poor bastard can hear his own Geiger counter in his sleep.
+VEIL7 The officers kept the Gold Serum one level below the guards. A neat way to discourage desertion.
+VEIL8 A dying man offers you his gear? Get the deal in writing. Families turn up out of nowhere.
+VEIL9 Easy. Sergeant Cole. I used to guard Enclave transports. Found a truck full of prisoners and tried to let them out. My own squad locked me in the exposure chamber for it.\n \nThere's Gold Serum on level fifteen, one floor down. Bring it back here to fourteen. I'd like to die with my hands steady enough to take this helmet off.
+VEIL10 Still shaking. Look for the Gold Serum on level fifteen. I'll wait here.
+VEIL11 There. First time in weeks I can feel my fingers. Take the Veil of Steel. If anyone asks, tell them I opened one truck. Tell them about the ones I let through, too.
+
+ANVIL1 Fury was a military foundry. When it shut down, the miners bought the tools for scrap. They set up a repair shop by the waste channel.
+ANVIL2 Slug's measured the same empty patch of floor six times this week. I hope that anvil fits.
+ANVIL3 Bring it straight to Slug. If you drop that thing on a foot I'm charging by the toe.
+ANVIL4 Grandma says the miners used to ring that anvil at shift change. Three blows meant it was time to put the stew on.
+ANVIL5 I can mend a cracked blade. Making one that'll hold an edge takes a better anvil.\n \nThe miners left the Anvil of Fury on a strip of rock in the waste channel on level ten. There's a narrow way across. Stay clear of the green muck.\n \nBring me the anvil and the first blade off it is yours.
+ANVIL6 Level ten, by the green waste channel. Follow the bank till you find the narrow crossing. The Anvil of Fury is on the other side.
+ANVIL7 FURY. There's the stamp. Give me a minute with that blade on the bench.\n \nThere. Try it on that scrap leather. Four layers in one stroke. I think I'll call it Slug's Edge.
+ANVIL8 Man spends all day hitting a piece of iron. Now he wants a bigger piece. Slug and me, we both got problems.
+ANVIL9 High heat, heavy industry, no ventilation. That foundry was killing people long before the bombs.
+ANVIL10 I'd make you an offer on the anvil, but then I'd have to move it.
+
+BLOOD1 Arkaine was the quartermaster. He kept his best armor in a vault behind three locks. Called the suit Valor. You'd need a fair bit of it to go after those keys.
+BLOOD2 Old Arkaine once stopped a bar fight by letting both parties hit him till they tired out. Good armor.
+BLOOD3 Those Blood Stones are red glass. I've dug enough chips out of scavengers to recognize the stuff.
+BLOOD4 Grandma says Arkaine wore Valor to his wedding. Bride's family had a reputation.
+BLOOD5 Three Blood Stones, one pedestal. Feed them in one at a time. That's how the old armory locks worked.
+BLOOD6 Wake me when you find the matching pants.
+BLOOD7 Check each room as it opens. The next Blood Stone should be inside.
+BLOOD8 Arkaine's Valor? I'll give you a fair price. Fair by local standards. I set those.
+
+WARLRD1 Colonel Briggs keeps the armory for the Enclave. Every gun in there has a number. So does every man.
+WARLRD2 A deserter told me Briggs makes his men scrub the armory floor after every execution. I offered him a job cleaning the bar. He asked if the kitchen needed help instead.
+WARLRD3 Colonel Briggs's armor has a medical unit built in. That's the rumor. I'd hate to be the one who had to refill it.
+WARLRD4 A guard scratched this on the back of a tray. "If you can read the name on the colonel's armor, he's already too close."
+WARLRD5 Colonel Briggs keeps the good stock behind him. You get past that suit of power armor, take a look at the racks.
+WARLRD6 Another colonel with a body count. Can't anybody down there get famous for a nice pot of stew?
+WARLRD7 The armory is a choke point. He can hold the passage to the next level with a handful of troops.
+WARLRD8 I tried buying surplus off Briggs. He said the last kid who asked was still out back, guarding the fence. Then he pointed to a skull on a post.
+WARLRD9 Colonel Briggs, Enclave. This armory is closed.
+
+INFRA1 The caravan called it a Star Shard. When the meteor broke up, every compass in the valley pointed at the same hill.
+INFRA2 I fed that caravan. Six bowls of stew, five spoons returned. Put the sixth on my list of losses.
+INFRA3 The crew kept the stone in a lead box. Slug ought to check it with a counter before he cuts it.
+INFRA4 I saw the caravan boss read fine print in the dark with that thing in her hand.
+INFRA5 A caravan found a piece of meteor iron. The manifest calls it a Star Shard. The Jackals took it when they hit the camp. One of the drivers saw them put it on a stand in their hideout on level five.\n \nBring it to my shop. I'll cut you a ring and keep the shavings for my trouble.
+INFRA6 Look for the Star Shard on a stand on level five. Hard to miss a rock that shines in the dark.
+INFRA7 That's it! There's a seam right down the middle. One tap and... there. Your very own Meteorite Band. Fancy name for a piece of sky with a hole in it.
+INFRA8 Lost a ring once. Found it in the bottom of my glass. Had to empty a lot of glasses first.
+INFRA9 Meteor iron with an unusual crystalline structure. Slug will ruin three files and enjoy every minute.
+INFRA10 Slug gets the shavings? Ask him how many rings he can make out of shavings.
+
+MUSH1 Vesper's been asking about a fungus that grows in the mines. She wants a sample with the cap still attached.
+MUSH2 Black mushrooms are off the menu. Permanently. By order of Doc Yarrow.
+MUSH3 Vesper sent you for Catalyst Serum? I'm down to my last vial. Bring me a fresh Brain from one of the creatures down there and I'll trade you for it.
+MUSH4 Fine specimen. Here's the Catalyst Serum. Take it back to Vesper. Don't use it till she's checked the batch.
+MUSH5 Whatever you're carrying for Vesper, please use a different bag for groceries.
+MUSH6 Vesper tried growing those in my shop. One morning the whole bench was breathing.
+MUSH7 Tubbs used to mix a Black Mushroom. Two parts whiskey, one part forgetting what the other part was.
+MUSH8 A Fungal Manual. See the diagram in the margin? That's the strain I need. Find a mushroom patch on level nine and bring me a Black Mushroom. Keep the cap intact.
+MUSH9 Big black cap, pale gills. Look for a mushroom patch on level nine. Bring the Black Mushroom back to me.
+MUSH10 That's the one. I'll start the culture. Now I need Catalyst Serum to speed things up.\n \nDoc Yarrow will trade you a vial for a fresh Brain. Check the next creature you kill. Take the Brain to the Doc, then bring the serum back to me.
+MUSH11 The Brain goes to Doc Yarrow. He'll give you Catalyst Serum for it. That's what I need.
+MUSH12 See that black film on the glass? The culture's ready. Looks like it didn't need any help after all.\n \nLet me check the vial. Clean seal, right color. Keep the Catalyst Serum. It's safe to use now.
+MUSH13 I don't carry fresh produce. If it's growing on something I sell, that's your problem.
+
+DOOM1 Those stars are radio relays. They're carrying orders to prepare P-17. If Frank Horrigan opens that line, the chemical goes straight into our water supply. Stop him on level sixteen.
+DOOM2 The last relay is answering. Find Horrigan on sixteen before he opens P-17. It runs straight into our water main.
+DOOM3 The order to stand by went through. We still have time. Get to level sixteen and stop Horrigan before he opens P-17.
+DOOM4 Sage used to fix radios. Show her that map.
+DOOM5 Those markings look like relay codes. Sage used to service those sets.
+DOOM6 Ask Sage. She taught me to plot a route by radio bearings.
+DOOM7 Military grid. Sage can read it better than I can.
+DOOM8 Stars underground. Had to happen sooner or later.
+DOOM9 Those dots are transmitters. Take the map to Sage.
+DOOM10 No collector's going to pay for a map that new. Sage might be able to tell you what those symbols mean.
+
+GARBUD1 Easy! I quit the Jackals. They won't follow me up here. Too scared of the ghouls. Give me some room to work. Come back in a bit and I'll have something for you.
+GARBUD2 Here, take this for a start. The good stuff takes time. Go on, give a man some privacy.
+GARBUD3 Almost done. Quit looking over my shoulder! Take another walk.
+GARBUD4 Know what? With gear this good I could get back into raiding. Starting with you.
+ZHAR1 Dr. Mercer. This is my lab, and you're letting dust in! Here, take a book. Go read it somewhere else. Keep your hands off my shelves.
+ZHAR2 I told you to leave my research alone! Let's see how you do as a test subject.
+
+BONER WARD REGISTER // Chamber of Bone\n \nAdmissions suspended. Access stair unlocked on level six. Use the levers in both wings to reach the Research Archive. Read the final entry before leaving.\n \nPatients still in our care will be listed as volunteers.
+BLOODY QUARTERMASTER'S NOTE\n \nArkaine's Valor is locked in the armory. Put the first Blood Stone in the Pedestal of Blood. Each side room holds the next one. Three stones open the main vault.\n \nIf I catch you wearing my armor on laundry duty again, you're fired.
+BLINDING RANGE LOG // Halls of the Blind\n \nEight o'clock. Six geckos in the pen.\nTen minutes later. One injection per animal.\nFive minutes after that. Pen appears empty. Lock intact.\n \nI can still hear them breathing.\n \nRecovery crew, collect the Optic Amulet inside. Count your people on the way out.
+BLOODWAR ARMORY ORDER // Level 13\n \nColonel Briggs has sealed the route down. P-17 sentries attack anyone without clearance. Anyone attempting to pass will be treated as a deserter. Anyone leaving a post to report a deserter will also be treated as a deserter.\n \nSigned, Armory Command
+
+# Each game selects one of three accounts, read at levels 4, 8 and 12.
+BOOK11 PUMP CREW // First shift\n \nSeven of us on the night call. Cut the power at the well. Our pump stopped. We could still hear another one running somewhere below us.\n \nFound a steel hatch behind the old temple stonework. Someone painted a jackal over the last toll mark. The water main runs down through the burial tunnels. We'll follow it from here.
+BOOK12 PUMP CREW // Second line\n \nJackals took our tools at the foot of the temple stairs. Foreman showed them a pass signed by Reverend Ward. Got one wrench back. They kept the rest.\n \nPast the last row of coffins we found a second pipe feeding into our main. P-17. Arrow points uphill. Valve's shut, but the pressure on the other side is climbing. The sound's coming up that pipe from the mines.
+BOOK13 PUMP CREW // Final shift\n \nFound the pumps. They're filling a tank marked INDUSTRIAL STERILANT. The outlet runs into P-17. Somebody's rigged it so they can open the valve from a bunker below the mines.\n \nForeman tried to shut the pumps off. Backup kicked in. Now there's a truck outside and a man in uniform asking for all seven of us by name.
+BOOK21 DUSTY'S LOST AND FOUND // Copied from the bar ledger\n \nOne coat. One boot, left. Seven lunch tins with the sandwiches still in them. All from the crew that went to check the pumps.\n \nReverend Ward says to keep the tins. They'll want their lunch when he brings them home.
+BOOK22 TRANSPORT RECEIPT // Burial tunnels\n \nSeven pump workers escorted to the mines. Jackals kept the tools. Night Raiders accepted one damaged Enclave eyebot for passage. Repairs charged to Reverend Ward.\n \nOne worker demanded to speak to a supervisor. Worker promoted to supervisor. All further complaints to be directed to him.
+BOOK23 LAB RECORD // P-17 intake test\n \nSeven pump workers given water from the test tank. Sterilant concentration matched the proposed dose for the town supply. No survivors.\n \nWard requests permission to return personal effects to the families. Command requests a larger trial.\n \nRequisition approved for one municipal water supply.
+BOOK31 RADIO CLUB // First transmission\n \nRan an antenna down the temple shaft. No static down there from the town generator. Picked up a fellow reading numbers. Every so often he stopped and said, very clearly, 'God bless America.'\n \nWe sent back a request for music.
+BOOK32 RADIO CLUB // Second transmission\n \nGot our music. Same twelve bars of a march, over and over. There's a voice under it if you turn the dial a hair. I recognized the names of the missing pump crew.\n \nTonight it read mine.
+BOOK33 RADIO CLUB // Last transmission\n \nFound out where the broadcast comes from. Enclave bunker under the mines. I'm hiding by a hot drain. Something's chewed right through the hose.\n \nWard checks in every hour. If he misses a call, they get P-17 ready. Only Horrigan can order them to open it. I traced the pipe on their map. It goes to our taps.\n \nTell the folks upstairs to store clean water. Now.
